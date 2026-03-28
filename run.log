@@ -1,0 +1,13 @@
+INFO:root:Job started
+INFO:root:Config loaded: seed=42, window=5, version=v1
+ERROR:root:Missing 'close' column
+INFO:root:Job started
+INFO:root:Config loaded: seed=42, window=5, version=v1
+ERROR:root:Missing 'close' column
+INFO:root:Job started
+INFO:root:Config loaded: seed=42, window=5, version=v1
+ERROR:root:Missing 'close' column
+INFO:root:Job started
+INFO:root:Config loaded: seed=42, window=5, version=v1
+INFO:root:Rows loaded: 10000
+INFO:root:Job completed successfully
